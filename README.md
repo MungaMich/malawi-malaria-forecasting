@@ -12,6 +12,8 @@ Malaria in Malawi peaks after the rains. If unusual weather gave early warning, 
 
 ## The dashboard
 
+**[Open the live dashboard](https://malawi-malaria-forecasts.streamlit.app/)**
+
 Compare forecasts with actual cases in 27 districts, see where forecasts are most reliable, and test how large a weather effect would have to be before this method noticed it.
 
 ![Map of Malawi showing which districts are hardest to forecast](images/app.png)
